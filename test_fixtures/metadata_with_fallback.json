@@ -1,0 +1,13 @@
+{
+  "title": "fallback_test.jpg",
+  "description": "Test metadata with invalid photoTakenTime but valid creationTime",
+  "imageViews": "2",
+  "creationTime": {
+    "timestamp": "1571673729",
+    "formatted": "Oct 21, 2019, 7:08:49 PM UTC"
+  },
+  "photoTakenTime": {
+    "timestamp": "invalid_timestamp",
+    "formatted": "Invalid timestamp"
+  }
+}
