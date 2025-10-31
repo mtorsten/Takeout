@@ -1,3 +1,5 @@
+**Note: This is an explorative project. I use this to learn about GenAI in coding and how Amazon Kiro in particular works through its spec driven approach. I also use it to learn and refresh coding skills for different languages. Nothing here is for production use. I have not yet vetted the code, apart from running it on a copy of my personal Google Photos Takeout. As far as I can see, it has worked well for me. Caveat Emptor.**
+
 # Google Photos Timestamp Updater
 
 A collection of tools to update file and directory timestamps based on Google Photos export metadata. This repository contains Python, Rust, and Pascal implementations, each offering different advantages for various use cases and environments.
